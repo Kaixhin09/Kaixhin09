@@ -46,19 +46,6 @@ I love learning new technologies and constantly pushing the boundaries of what I
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🛠️ Skills
-
-<div align="center">
-
-| 🌐 Frontend | ⚙️ Backend | 🎮 Game Dev | 📊 Other |
-|-------------|-----------|-----------|---------|
-| HTML/CSS | Node.js | GDScript | Python |
-| JavaScript | Express | C# | Java |
-| React | MongoDB | C++ | Video Editing |
-| Vite | REST APIs | Game Design | Problem Solving |
-
-</div>
-
 ## 🚀 What I'm Interested In
 
 - 🌟 Building full-stack web applications
